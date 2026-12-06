@@ -1,4 +1,4 @@
-FROM node:26.13.1-bookworm-slim AS development
+FROM node:26.14.0-bookworm-slim AS development
 
 RUN apt-get update \
     && apt-get install --no-install-recommends -y ca-certificates curl git \
